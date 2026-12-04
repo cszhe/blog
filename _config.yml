@@ -59,7 +59,7 @@ defaults:
       layout: post
       comments: true
       toc: true
-      math: true
+      math: false
       permalink: /:title
   - scope:
       path: _drafts
