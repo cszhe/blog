@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Sequel: How Hard Is It to Collect 40 Cubeez?"
+math: true
 lang: en
 date: 2025-03-10 14:06
 category: Work and Study

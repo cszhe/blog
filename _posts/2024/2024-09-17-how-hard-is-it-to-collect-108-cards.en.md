@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How Hard Is It to Collect 108 Cards?"
+math: true
 lang: en
 date: 2024-09-17 14:06
 category: Work and Study
@@ -13,7 +14,7 @@ ai_translated: true
 
 The collectible cards from the Water Margin series inside Xiaowanxiong crispy noodles were a childhood obsession for many. I knew kids who would do anything to collect all 108 cards — some would even throw away the noodles and keep only the cards. But I never met a single person who actually completed the full set. Why? I suspect some cards were never printed — they weren't evenly distributed. Just my conspiracy theory, no evidence.
 
-Fast forward 20-30 years, and I'm on the other side of the planet starting another card collection journey. Woolworths launched a promotion called "Disney Worlds of Wonder." Spend $30, get a pack of 3 cards. 108 cards total (why is everyone so obsessed with 108?). There's even a special collector's album. The cards feature classic Disney characters from all four major franchises: Disney, Pixar, Marvel, and Star Wars. Kids went absolutely crazy. Parents were forced to shop at Woolworths constantly.
+Fast forward 20-30 years, and I'm on the other side of the planet starting another card collection journey. Woolworths launched a promotion called "Disney Worlds of Wonder." Spend <span class="tex2jax_ignore">$30</span>, get a pack of 3 cards. 108 cards total (why is everyone so obsessed with 108?). There's even a special collector's album. The cards feature classic Disney characters from all four major franchises: Disney, Pixar, Marvel, and Star Wars. Kids went absolutely crazy. Parents were forced to shop at Woolworths constantly.
 
 ![Disney Cards](/uploads/2024/disney.webp)
 
@@ -29,13 +30,13 @@ $$\sum_{n=0}^{107} \frac{108}{108-n} = 108 \sum_{n=1}^{108} \frac{1}{n} \approx 
 
 Looks familiar — it's the harmonic series. I know there's an approximate formula. Qian's high school curriculum won't cover this, but he figured it out.
 
-So on average, you need to spend $5,685 NZD at Woolworths (each pack of 3 costs $30, so roughly $10 per card). Problem solved.
+So on average, you need to spend <span class="tex2jax_ignore">$5,685</span> NZD at Woolworths (each pack of 3 costs <span class="tex2jax_ignore">$30</span>, so roughly <span class="tex2jax_ignore">$10</span> per card). Problem solved.
 
 ## Reality Check
 
 Wait. Qian's calculation isn't wrong per se, but it's not precise. Two issues:
 
-- Each pack has 3 cards, and they never repeat within a pack. The simplest example: to get 3 unique cards, spending $30 gives you 100% probability. But with Xiaowanxiong cards, buying 3 packs doesn't give you 3 unique cards — they could repeat. The probability of 3 unique cards is only $\frac{108-3}{108}$. This makes the actual result lower than calculated.
+- Each pack has 3 cards, and they never repeat within a pack. The simplest example: to get 3 unique cards, spending <span class="tex2jax_ignore">$30</span> gives you 100% probability. But with Xiaowanxiong cards, buying 3 packs doesn't give you 3 unique cards — they could repeat. The probability of 3 unique cards is only $\frac{108-3}{108}$. This makes the actual result lower than calculated.
 - You buy cards in packs of 3, not individually. You can't just buy 1 card and stop the moment you get the one you need. This makes the actual result higher than calculated.
 
 So a precise calculation requires more complex probability theory. I won't derive the analytical solution — interested readers can try.
@@ -70,7 +71,7 @@ def main():
 main()
 ```
 
-Running this gives about $5,635 — slightly less than Qian's calculation.
+Running this gives about <span class="tex2jax_ignore">$5,635</span> — slightly less than Qian's calculation.
 
 ## Extended Questions
 

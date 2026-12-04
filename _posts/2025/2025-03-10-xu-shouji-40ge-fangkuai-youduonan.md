@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "续: 收集40个方块有多难"
+math: true
 lang: zh-CN
 date: 2025-03-10 14:06
 category: 工作和学习
